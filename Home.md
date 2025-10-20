@@ -2,12 +2,6 @@ Welcome to the adaptation-atlas-assistant wiki!
 
 ## Architecture
 
-The current proposed high-level system architecture looks like this:
+The current proposed high-level system architecture looks a bit like this:
 
-```mermaid
-graph TD
-  frontend[React frontend] --> fastapi[FastAPI application] --> agent[LangGraph agent]
-  streamlit["Streamlit app (debug)"] --> fastapi
-```
-
-The tool structure of the agent is still under development.
+<img width="1567" height="2417" alt="image" src="https://github.com/user-attachments/assets/8590f29e-a623-41fe-b16c-d1940355ef6b" />
