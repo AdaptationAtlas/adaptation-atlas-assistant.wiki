@@ -20,4 +20,4 @@ Outputs:
 - Map summary of rural population
 - Map of irrigated vs rain fed agriculture
 
-<img width="3974" height="4026" alt="image" src="https://github.com/user-attachments/assets/7fe3a0b2-fa3d-4098-b1f6-4f532789b281" />
+<img alt="image" src="https://github.com/user-attachments/assets/7fe3a0b2-fa3d-4098-b1f6-4f532789b281" />
