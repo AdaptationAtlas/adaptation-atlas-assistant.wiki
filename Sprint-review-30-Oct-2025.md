@@ -5,10 +5,13 @@
   - @aliziel infra (maybe)
   - @gadomski FastAPI, Agent, rich STAC
 - Loading (next sprint's goals)
-  - Deploy and link frontend and backend
-  - Charts
-  - Map
-  - More datasets (will need help from Atlas folks on this)
+  - Frontend+backend integration
+    - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/41
+    - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/40
+    - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/65
+    - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/60
+    - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/59
+  - More datasets (will need help from Atlas folks on this): https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/52
   - ...?
 - Backlog refinement (time permitting)
 
