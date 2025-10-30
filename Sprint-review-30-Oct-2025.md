@@ -2,6 +2,7 @@
 
 - Demos
   - @indraneel frontend
+    - New user oritentation may be a later refinement step
   - @aliziel infra (maybe)
   - @gadomski Agent and rich STAC
 - Loading (next sprint's goals)
