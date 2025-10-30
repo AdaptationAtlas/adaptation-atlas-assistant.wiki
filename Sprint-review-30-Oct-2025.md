@@ -3,7 +3,7 @@
 - Demos
   - @indraneel frontend
   - @aliziel infra (maybe)
-  - @gadomski FastAPI, Agent, rich STAC
+  - @gadomski Agent and rich STAC
 - Loading (next sprint's goals)
   - Frontend+backend integration
     - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/41
