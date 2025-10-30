@@ -2,7 +2,7 @@
 
 - Demos
   - @indraneel frontend
-    - New user orientation may be a later refinement step
+    - New user orientation may be a later refinement step ... maybe one of those "tutorial click-through" interfaces
     - Will a new user go to the sidebar first or go to the prompt? (a question maybe for @faustoperez)
   - @aliziel infra (maybe)
   - @gadomski Agent and rich STAC
