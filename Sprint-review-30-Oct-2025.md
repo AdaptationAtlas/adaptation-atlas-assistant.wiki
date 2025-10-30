@@ -6,6 +6,7 @@
     - Will a new user go to the sidebar first or go to the prompt? (a question maybe for @faustoperez)
   - @aliziel infra (maybe)
   - @gadomski Agent and rich STAC
+    - @gadomski to create a template of the fields we need to richly describe metadata
 - Loading (next sprint's goals)
   - Frontend+backend integration
     - https://github.com/AdaptationAtlas/adaptation-atlas-assistant/issues/41
