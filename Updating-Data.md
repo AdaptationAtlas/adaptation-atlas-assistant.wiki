@@ -21,5 +21,7 @@ Manual Trigger:
 - Ensure the `main` branch is selected.
 - Click the final "Run workflow" button.
 
-  <img width="1000" height="346" alt="Screenshot 2025-12-10 at 3 32 41 PM" src="https://github.com/user-attachments/assets/410f5a65-570d-405f-afa5-2cc6cdd88d6d" />
+  <img width="1164" height="380" alt="Screenshot 2025-12-10 at 3 24 57 PM" src="https://github.com/user-attachments/assets/31ca8756-5f52-48b1-8724-b42effee8cbe" />
+
+
 
