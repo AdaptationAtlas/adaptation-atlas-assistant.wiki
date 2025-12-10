@@ -12,9 +12,14 @@ Merge into main:
 Manual Trigger:
 
 - You can manually run the "Rebuild Container and Deploy to ECS" workflow without creating a Pull Request.
-- Navigate to the workflow page.
-- Find and click the "Run workflow" button.
-- A dropdown menu will appear.
+- Navigate to the workflow page listed under Actions.
+
+  <img width="500" height="380" alt="Screenshot 2025-12-10 at 3 25 21 PM" src="https://github.com/user-attachments/assets/1ad003d2-698b-4942-800e-1a7ad71f6b0f" />
+
+- Click on the `Rebuild Container and Deploy to ECS` workflow.
+- Find and click the "Run workflow" button where a dropdown menu will appear.
 - Ensure the `main` branch is selected.
 - Click the final "Run workflow" button.
+
+  <img width="700" height="366" alt="Screenshot 2025-12-10 at 3 32 41 PM" src="https://github.com/user-attachments/assets/410f5a65-570d-405f-afa5-2cc6cdd88d6d" />
 
