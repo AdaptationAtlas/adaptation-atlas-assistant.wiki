@@ -12,7 +12,7 @@ Merge into main:
 Manual Trigger:
 
 - You can manually run the "Rebuild Container and Deploy to ECS" workflow without creating a Pull Request.
-- Only users with write permissions can execute this workflow.
+- Keep in mind only users with write permissions can execute this workflow.
 - Navigate to the workflow page listed under Actions.
 
   <img width="603" height="380" alt="Screenshot 2025-12-10 at 3 25 21 PM" src="https://github.com/user-attachments/assets/a220c38a-c4ad-4680-b8b3-b34389ddc734" />
