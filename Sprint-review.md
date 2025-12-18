@@ -4,6 +4,18 @@ This document contains all sprint review sessions in reverse chronological order
 
 ---
 
+## Handoff - December 28, 2025
+
+- Demo
+- Main handoff document
+- Website design handoff document
+- Remaining TODOs
+  - Invoice
+  - Transfer account
+  - ...?
+
+---
+
 ## Sprint Review - November 26, 2025
 
 ### Demos
