@@ -13,6 +13,7 @@ This document contains all sprint review sessions in reverse chronological order
   - Questions fielding into the Slack channel
   - Invoice
   - Transfer account
+  - @gadomski to re-send costs
   - ...?
 
 ---
