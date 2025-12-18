@@ -10,6 +10,7 @@ This document contains all sprint review sessions in reverse chronological order
 - Website design handoff document
 - Demo
 - Remaining TODOs
+  - Questions fielding into the Slack channel
   - Invoice
   - Transfer account
   - ...?
